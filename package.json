@@ -1,0 +1,25 @@
+{
+  "name": "@sdantu/bashbuddy",
+  "version": "1.0.1",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "bashbuddy": "./bin/bashbuddy.js"
+  },
+  "scripts": {
+    "start": "node start.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "bash-parser": "^0.5.0",
+    "better-sqlite3": "^12.10.0",
+    "chalk": "^5.6.2",
+    "get-port": "^7.2.0",
+    "node-pty": "^1.1.0",
+    "ws": "^8.21.0"
+  }
+}

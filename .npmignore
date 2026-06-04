@@ -1,0 +1,4 @@
+node_modules/
+.bashbuddy/
+*.sqlite
+test-pty.js
