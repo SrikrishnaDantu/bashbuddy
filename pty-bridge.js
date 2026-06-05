@@ -22,7 +22,8 @@ export class PTYBridge extends EventEmitter {
   }
 
   spawn() {
-    this.shell = pty.spawn('/bin/zsh', ['--no-rcs'], {
+    const shell = process.env.SHELL || '/bin/zsh';
+    this.shell = pty.spawn(shell, ['--no-rcs'], {
       name: 'xterm-256color',
       cols: 160,
       rows: 40,
